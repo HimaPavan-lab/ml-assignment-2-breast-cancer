@@ -23,9 +23,8 @@ st.title("Breast Cancer Classification - ML Models Comparison")
 
 st.write("Upload a CSV file to test different trained models.")
 
-
 # Load models
-    model_files = {
+model_files = {
     "Logistic Regression": "logistic_regression.pkl",
     "Decision Tree": "decision_tree.pkl",
     "KNN": "knn.pkl",
@@ -33,7 +32,6 @@ st.write("Upload a CSV file to test different trained models.")
     "Random Forest": "random_forest.pkl",
     "XGBoost": "xgboost.pkl"
 }
-
 
 selected_model_name = st.selectbox("Select Model", list(model_files.keys()))
 
